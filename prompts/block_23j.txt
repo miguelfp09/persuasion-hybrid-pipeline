@@ -1,0 +1,5 @@
+For EVERY technique, evaluate it independently of the others and provide:
+- justification: one brief sentence always written in English, regardless of the language of the text. If the technique is present, quote the exact words from the text that realize it, keeping them in their original language (do not translate the quote), and explain in English why. If it is absent, explain in English why the definition is not met.
+- present: exactly "Yes" or "No" in English. Use no other value. It must be consistent with the justification.
+
+A text may contain several techniques or none.

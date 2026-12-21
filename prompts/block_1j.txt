@@ -1,0 +1,5 @@
+Evaluate every technique independently of the others and provide:
+- justification: one brief paragraph always written in English, regardless of the language of the text. For each technique you identify as present, quote the exact words from the text that realize it, keeping them in their original language (do not translate the quote), and explain in English why the definition is met. If no technique is present, explain in English why.
+- techniques: the list of the techniques present in the text, using exactly the names given above in English (e.g., "Loaded_Language", "Appeal_to_Fear-Prejudice"). Include each technique at most once. Leave the list empty if none is present. It must be consistent with the justification.
+
+A text may contain several techniques or none.
